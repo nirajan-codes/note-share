@@ -1,0 +1,65 @@
+class VariablesDataTypesOperators {
+    public static void main(String[] args) {
+
+        // Variables and Data Types
+        int num1 = 20,
+         num2 = 10;
+        double price = 99.99;
+        char grade = 'A';
+        String name = "Rachana";
+        boolean isAvailable = true;
+        
+
+        // Displaying Variables
+        
+        System.out.println("Integer num1: " + num1);
+        System.out.println("Integer num2: " + num2);
+        System.out.println("Double price: " + price);
+        System.out.println("Character grade: " + grade);
+        system.out.println("String Name:"+ name);
+        System.out.println("Boolean isAvailable: " + isAvailable);
+
+        // Arithmetic Operators
+        System.out.println("\n===== ARITHMETIC OPERATIONS =====");
+        System.out.println("Addition: " + (num1 + num2));
+        System.out.println("Subtraction: " + (num1 - num2));
+        System.out.println("Multiplication: " + (num1 * num2));
+        System.out.println("Division: " + (num1 / num2));
+        System.out.println("Modulus: " + (num1 % num2));
+
+        // Relational Operators
+        System.out.println("\n===== RELATIONAL OPERATIONS =====");
+        System.out.println("num1 > num2: " + (num1 > num2));
+        System.out.println("num1 < num2: " + (num1 < num2));
+        System.out.println("num1 == num2: " + (num1 == num2));
+        System.out.println("num1 != num2: " + (num1 != num2));
+
+        // Logical Operators
+        System.out.println("\n===== LOGICAL OPERATIONS =====");
+        System.out.println("(num1 > 15 && num2 < 20): " + (num1 > 15 && num2 < 20));
+        System.out.println("(num1 < 15 || num2 < 20): " + (num1 < 15 || num2 < 20));
+        System.out.println("!(num1 == num2): " + !(num1 == num2));
+
+        // Assignment Operators
+        int result = num1;
+        System.out.println("\n===== ASSIGNMENT OPERATIONS =====");
+        System.out.println("Initial result: " + result);
+
+        result += num2;
+        System.out.println("After += : " + result);
+
+        result -= num2;
+        System.out.println("After -= : " + result);
+
+        result *= num2;
+        System.out.println("After *= : " + result);
+
+        result /= num2;
+        System.out.println("After /= : " + result);
+
+        // Unary Operators
+        System.out.println("\n===== UNARY OPERATIONS =====");
+        System.out.println("Increment num1: " + (++num1));
+        System.out.println("Decrement num2: " + (--num2));
+    }
+}
